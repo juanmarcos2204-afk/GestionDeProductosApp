@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GestionProducto.UI/GestionProducto.UI.csproj" />
+  <Project Path="GestionProductos.Datos/GestionProductos.Datos.csproj" />
+  <Project Path="GestionProductos.Entidades/GestionProductos.Entidades.csproj" />
+  <Project Path="GestionProductos.Servicio/GestionProductos.Servicio.csproj" />
+</Solution>
