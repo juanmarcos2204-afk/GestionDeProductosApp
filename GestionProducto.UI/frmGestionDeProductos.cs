@@ -34,7 +34,7 @@ namespace GestionProducto.UI
                     Precio = decimal.Parse(txtPrecio.Text),
                     Stock = int.Parse(txtStock.Text),
                 };
-
+    
                 _productoServicio.RegistrarProducto(dto);
 
                 MessageBox.Show("¡Producto registrado con éxito!");
