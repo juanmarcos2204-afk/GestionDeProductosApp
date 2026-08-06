@@ -1,6 +1,6 @@
 ﻿using GestionProductos.Datos.Repositorios;
 using GestionProductos.Entidades;
-using GestionProductos.Servicio.DTOs;
+using GestionProductos.Servicio.DTOs.Productos;
 using System;
 using System.Collections.Generic;
 
@@ -35,12 +35,12 @@ namespace GestionProductos.Servicio
             return listaDtos;
         }
 
-        public ListadoProductoDTO ObtenerPorId(int id)
+        public ListadoProductoDTO? ObtenerPorId(int id)
         {
             if (id <= 0)
                 throw new ArgumentException("El ID debe ser mayor a cero");
 
-            Producto producto = _repositorio.ObtenerPorId(id);
+            Producto? producto = _repositorio.ObtenerPorId(id);
 
             if (producto == null)
                 return null;
@@ -78,7 +78,7 @@ namespace GestionProductos.Servicio
                 }
             }
 
-            Producto entidad = new Producto
+            Producto? entidad = new Producto
             {
                 Nombre = dto.Nombre.Trim(),
                 Precio = dto.Precio,
@@ -106,7 +106,7 @@ namespace GestionProductos.Servicio
             if (dto.Stock < 0)
                 throw new ArgumentException("El stock no puede ser menor a cero");
 
-            Producto productoExistente = _repositorio.ObtenerPorId(id);
+            Producto? productoExistente = _repositorio.ObtenerPorId(id);
 
             if (productoExistente == null)
                 throw new InvalidOperationException("El producto que intenta modificar no existe en la base de datos");
@@ -132,7 +132,7 @@ namespace GestionProductos.Servicio
             if (id <= 0)
                 throw new ArgumentException("El ID proporcionado debe ser mayor a cero");
 
-            Producto productoExistente = _repositorio.ObtenerPorId(id);
+            Producto? productoExistente = _repositorio.ObtenerPorId(id);
 
             if (productoExistente == null)
                 throw new InvalidOperationException("El producto no existe en la base de datos");

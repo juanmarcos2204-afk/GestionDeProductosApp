@@ -6,6 +6,7 @@ namespace GestionProductos.Datos
     public class AppDbContext : DbContext
     {
         public DbSet<Producto> Producto { get; set; }
+        public DbSet<Usuario> Usuarios { get; set; }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {

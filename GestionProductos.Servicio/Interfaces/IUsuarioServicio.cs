@@ -1,0 +1,13 @@
+﻿using GestionProductos.Servicio.DTOs.Usuarios;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace GestionProductos.Servicio.Interfaces
+{
+    public interface IUsuarioServicio
+    {
+        UsuarioSesionDTO? IniciarSesion(LoginUsuarioDTO datosLogin);
+        void RegistrarUsuario(RegistrarUsuarioDTO datosRegistro);
+    }
+}

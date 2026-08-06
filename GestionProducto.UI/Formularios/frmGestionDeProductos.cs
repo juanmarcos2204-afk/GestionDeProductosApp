@@ -1,5 +1,5 @@
 using GestionProductos.Servicio;
-using GestionProductos.Servicio.DTOs;
+using GestionProductos.Servicio.DTOs.Productos;
 
 namespace GestionProducto.UI
 {
@@ -73,10 +73,10 @@ namespace GestionProducto.UI
             {
                 DataGridViewRow fila = dgvProductos.Rows[e.RowIndex];
 
-                txtId.Text = fila.Cells["Id"].Value.ToString();
-                txtNombre.Text = fila.Cells["Nombre"].Value.ToString();
-                txtPrecio.Text = fila.Cells["Precio"].Value.ToString();
-                txtStock.Text = fila.Cells["Stock"].Value.ToString();
+                txtId.Text = fila.Cells["Id"].Value?.ToString() ?? "";
+                txtNombre.Text = fila.Cells["Nombre"].Value?.ToString() ?? "";
+                txtPrecio.Text = fila.Cells["Precio"].Value?.ToString()?? "";
+                txtStock.Text = fila.Cells["Stock"].Value?.ToString() ?? "";
             }
         }
 

@@ -12,7 +12,7 @@ namespace GestionProductos.Datos.Repositorios
             }
         }
 
-        public Producto ObtenerPorId(int id)
+        public Producto? ObtenerPorId(int id)
         {
             using (var context = new AppDbContext())
             {
