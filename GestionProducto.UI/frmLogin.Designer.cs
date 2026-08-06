@@ -30,13 +30,13 @@
         {
             Logo = new Panel();
             Login = new Panel();
+            txtClaveUsuario = new TextBox();
             lblContraseña = new Label();
             lblNombre = new Label();
             lblIniciarSesion = new Label();
             txtNombreUsuario = new TextBox();
             btnRegistrar = new Button();
             btnIniciarSesion = new Button();
-            txtClaveUsuario = new TextBox();
             Login.SuspendLayout();
             SuspendLayout();
             // 
@@ -64,6 +64,13 @@
             Login.Name = "Login";
             Login.Size = new Size(433, 450);
             Login.TabIndex = 1;
+            // 
+            // txtClaveUsuario
+            // 
+            txtClaveUsuario.Location = new Point(58, 222);
+            txtClaveUsuario.Name = "txtClaveUsuario";
+            txtClaveUsuario.Size = new Size(306, 27);
+            txtClaveUsuario.TabIndex = 7;
             // 
             // lblContraseña
             // 
@@ -98,9 +105,8 @@
             // txtNombreUsuario
             // 
             txtNombreUsuario.Location = new Point(58, 138);
-            txtNombreUsuario.Multiline = true;
             txtNombreUsuario.Name = "txtNombreUsuario";
-            txtNombreUsuario.Size = new Size(306, 48);
+            txtNombreUsuario.Size = new Size(306, 27);
             txtNombreUsuario.TabIndex = 2;
             // 
             // btnRegistrar
@@ -121,14 +127,6 @@
             btnIniciarSesion.Text = "Iniciar";
             btnIniciarSesion.UseVisualStyleBackColor = true;
             btnIniciarSesion.Click += btnIniciarSesion_Click;
-            // 
-            // txtClaveUsuario
-            // 
-            txtClaveUsuario.Location = new Point(58, 222);
-            txtClaveUsuario.Multiline = true;
-            txtClaveUsuario.Name = "txtClaveUsuario";
-            txtClaveUsuario.Size = new Size(306, 48);
-            txtClaveUsuario.TabIndex = 7;
             // 
             // frmLogin
             // 
