@@ -32,7 +32,7 @@ namespace GestionProductos.Servicio
             };
         }
 
-        public void RegistrarUsuario(RegistrarUsuarioDTO datosRegistro)
+        public UsuarioSesionDTO RegistrarUsuario(RegistrarUsuarioDTO datosRegistro)
         {
             var usuarioExistente = _usuarioRepositorio.ObtenerPorNombreUsuario(datosRegistro.NombreUsuario);
 
@@ -41,11 +41,21 @@ namespace GestionProductos.Servicio
             var nuevoUsuario = new Usuario
             {
                 NombreUsuario = datosRegistro.NombreUsuario,
+                NombreCompleto = datosRegistro.NombreCompleto,
                 Clave = datosRegistro.Clave,
                 Rol = datosRegistro.Rol,
+                Estado = true,
             };
 
+
             _usuarioRepositorio.Agregar(nuevoUsuario);
+
+            return new UsuarioSesionDTO
+            {
+                NombreUsuario = nuevoUsuario.NombreUsuario,
+                Rol = nuevoUsuario.Rol,
+            };
+
         }
     }
 }

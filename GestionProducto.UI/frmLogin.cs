@@ -21,7 +21,7 @@ namespace GestionProducto.UI
 
         private void frmLogin_Load(object sender, EventArgs e)
         {
-            
+
         }
 
         private void btnIniciarSesion_Click(object sender, EventArgs e)
@@ -49,8 +49,13 @@ namespace GestionProducto.UI
             {
                 MessageBox.Show(ex.Message, "Atención", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
+        }
 
-
+        private void btnRegistrar_Click(object sender, EventArgs e)
+        {
+            
+            frmUsuarioRegistro frmRegistro = new frmUsuarioRegistro(_usuarioServicio);
+            frmRegistro.Show();
         }
     }
 }

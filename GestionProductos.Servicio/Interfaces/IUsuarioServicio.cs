@@ -8,6 +8,6 @@ namespace GestionProductos.Servicio.Interfaces
     public interface IUsuarioServicio
     {
         UsuarioSesionDTO? IniciarSesion(LoginUsuarioDTO datosLogin);
-        void RegistrarUsuario(RegistrarUsuarioDTO datosRegistro);
+        UsuarioSesionDTO RegistrarUsuario(RegistrarUsuarioDTO datosRegistro);
     }
 }

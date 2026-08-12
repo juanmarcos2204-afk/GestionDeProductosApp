@@ -22,7 +22,28 @@ namespace GestionProducto.UI
 
         private void frmPrincipal_Load(object sender, EventArgs e)
         {
-           
+
+        }
+
+        private void cerrarSesiónToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void CargarVista(UserControl vista)
+        {
+            panelContenedor.Controls.Clear();
+
+            vista.Dock = DockStyle.Fill;
+
+            panelContenedor.Controls.Add(vista);
+
+        }
+
+        private void nuevoProductoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ucProductos vistaProductos = new ucProductos();
+            CargarVista(vistaProductos);
         }
     }
 }
